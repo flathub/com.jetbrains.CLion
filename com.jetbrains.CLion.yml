@@ -60,8 +60,8 @@ modules:
       - --with-included-zlib
     sources:
       - type: archive
-        url: https://download.samba.org/pub/rsync/src/rsync-3.5.1.tar.gz
-        sha256: c55f9c9dc10fb8bec397b399a0fdded53cc9a2d8e30891bb0d63724d25c37bef
+        url: https://download.samba.org/pub/rsync/src/rsync-3.5.2.tar.gz
+        sha256: a10d591825251e070f74c98df3daad195def4ed81b4a2de16169026aea33f6c8
         x-checker-data:
           project-id: 4217
           stable-only: true
@@ -99,9 +99,9 @@ modules:
         path: idea.properties
       - type: extra-data
         filename: clion.tar.gz
-        sha256: c1d1422450146fb749f18c201af272ef349dcba79a819cf4f72710e2324f0941
-        size: 1894440808
-        url: https://download.jetbrains.com/cpp/CLion-2026.2.4.tar.gz
+        sha256: 5d49fcf318a7fe14c07bb823453baa72c9fc462aa480a10580522957de171650
+        size: 2170446319
+        url: https://download.jetbrains.com/cpp/CLion-2026.3.2.1.tar.gz
         only-arches:
           - x86_64
         x-checker-data:
@@ -110,9 +110,9 @@ modules:
           is-main-source: true
       - type: extra-data
         filename: clion.tar.gz
-        sha256: be7f7da3776838a346e86b1256610642dbea6b7a7fcb3d590a4fddeb46adc24b
-        size: 1911384933
-        url: https://download.jetbrains.com/cpp/CLion-2026.2.4-aarch64.tar.gz
+        sha256: fa7d99c0ae15d65f9d4ed9ef7fc10f6fb3b6122f3b636bded4180fecf6e1e08f
+        size: 2164921721
+        url: https://download.jetbrains.com/cpp/CLion-2026.3.2.1-aarch64.tar.gz
         only-arches:
           - aarch64
         x-checker-data:
